@@ -1,0 +1,15 @@
+{
+  "short_name": "Aura Elite",
+  "name": "Aura Elite Events - Business Suite",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#C9A76D",
+  "background_color": "#F8F6F4"
+}
